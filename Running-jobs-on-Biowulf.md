@@ -22,6 +22,8 @@ srun: error: x11: no local DISPLAY defined, skipping
 [username@cn3317 ]$     
 ```
 
+If you exit the Biowulf system while running an interactive node, your job will be terminated. To keep jobs running after you log out you will need to run a batch or swarm job. 
+
 ## 2. Batch jobs
 Most jobs on Biowulf should be run as batch jobs using the "sbatch" command. We'll see an example of running a batch job later in the tutorial using the "hisat" command. 
 
