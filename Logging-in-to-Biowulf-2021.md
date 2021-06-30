@@ -1,4 +1,4 @@
-For this tutorial, you will be using either your own Biowulf account, or a student account. If you do not have a Biowulf account, see the instructor to get the login and password for a student account. To work on the NIH/Biowulf system you will need to be working on a government-issued computer on either the NIH PRIVATE wireless or a direct connection. 
+For this tutorial, you will be using either your own Biowulf account, or a student account. If you do not have a Biowulf account, see the instructor to get the login and password for a student account. To work on the NIH/Biowulf system you will need to be working on a government-issued computer on either the NIH campus or via VPN connection. 
  
 ### Logging into Biowulf from a Windows PC
 1. If you are using a Windows PC, you will need to download and install the PuTTY program. [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
